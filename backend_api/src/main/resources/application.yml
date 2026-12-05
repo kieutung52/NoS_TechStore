@@ -6,6 +6,10 @@ spring:
     # Trên server: đặt các biến này làm biến môi trường thật thay vì dùng file.
     import: optional:file:.env.local[.properties]
 
+  http:
+    converters:
+      preferred-json-mapper: jackson2
+
   datasource:
     url: ${DB_URL:jdbc:postgresql://localhost:5432/techstore}
     username: ${DB_USERNAME:techstore_app}
